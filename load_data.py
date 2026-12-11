@@ -91,12 +91,7 @@ def prepareDataSet(specs_low_res,condition,train_len,val_len,device,batchsize,sh
     print("training data size: ", training_data.size(),'label: ',training_label.size())
     print("validation data size: ", val_data.size(),'label: ',val_label.size())
     print("test data size: ", test_data.size(),'label: ',test_label.size())
-<<<<<<< HEAD
-
     return DataLoader(training_data,training_label,batchsize)
-=======
-    return DataLoader(training_data,training_label)
->>>>>>> parent of 364e339 (Training and file)
 
 
 
